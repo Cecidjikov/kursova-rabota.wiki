@@ -1,0 +1,1 @@
+tova sa izpolzvanite tehnologii
